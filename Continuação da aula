@@ -1,0 +1,44 @@
+include <stdio.h>
+//CARTA 1////JÁ O PRINTF SERVE COMO A "FALA DO COMPUTADOR" ELE QUE FAZ O PROGRAMA SE COMUNICAR CONOSCO//
+
+int main(){      
+char estado1[] = "Rio de janeiro";
+char carta1[] = "Ao1";
+char cidade1[] = "Rio de janeiro";
+int  populacao1 = 6730729;
+float area1 = 43.696;
+float pib1 = 1.17;
+int turisticos1 = 100;
+//ATENÇÃO AOS DIRETORIOS INT,CHAR E FLOAT, CADA UM DELES POSSUI UMA FINALIDADE DIFERENTE E CASO USADOS//
+//DE FORMA INCORRETA O CODIGO NÃO VAI RODAR//
+//CARTA 2//
+
+char estado2[] = "Sao paulo";
+char carta2[] = "Ao2";
+char cidade2[] = "Sao paulo";
+int  populacao2 = 11904961;
+float area2 = 1521.0;
+float pib2 = 3.44;
+int turisticos2 = 20;
+ // %S É USADA PARA NOMES OU COISAS ESCRITAS SEMPRE NO "CHAR"//
+         //%D USADA PARA NUMERO INTEIROS SEMPRE USADA NO "INT//
+printf("comparacao de cartas(atributo:populacao):\n\n");
+
+printf("carta1 %s (%s):%d\n",cidade1,estado1,populacao1);
+
+printf("carta2 %s (%s):%d\n",cidade2,estado2,populacao2);
+
+if (populacao1 >= populacao2){
+  printf("A carta1 venceu essa rodada!");
+}
+
+else if(populacao2 > populacao1){
+  printf("A carta2 venceu essa rodada!");
+}
+else
+{
+  printf("EMPATE");
+}
+//PARA FAZER A CARTA 2 EU TIVE DE MUDAR O NOME DOS DIRETORIOS PARA NÃO HAVER BUGS//
+}
+
